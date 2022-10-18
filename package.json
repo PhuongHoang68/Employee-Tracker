@@ -5,7 +5,7 @@
   "main": "team-code.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node team-code.js"
+    "start": "node init && node team-code.js"
   },
   "repository": {
     "type": "git",
